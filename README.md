@@ -5,7 +5,7 @@
 A small Swift library that turns `xcodebuild`, `swift build` and `swift test` output into a short, typed *evidence packet* with a hard byte ceiling. It counts exactly how many errors and test failures it left out and carries the path to the full log. It reports `unknown` when the log doesn’t show the run finishing (except for the gaps listed under [What does it not guarantee?](#questions-you-might-have)), and when a run fails without an error line it recognises, it says so and keeps the lines around the failure.
 
 This is the runnable demo for the article *“Stop Feeding Your Coding Agent Raw xcodebuild Logs. Give It a 1 KB Contract.”*
-Article: (added after publish)
+Article: [Stop Feeding Your Coding Agent Raw xcodebuild Logs. Give It a 1 KB Contract.](https://medium.com/@er.rajatlakhina/stop-feeding-your-coding-agent-raw-xcodebuild-logs-give-it-a-1-kb-contract-1853fa7b3c3d) on Medium.
 
 <p align="center">
   <img src="Demo/Screenshots/compile-errors-1kb.png" width="260" alt="The demo app on an iPhone 17 Pro Simulator: a 138,659-byte failed xcodebuild log packed into a 461-byte packet listing three compile errors with file, line and column.">
@@ -200,7 +200,7 @@ Demo.xcodeproj                app project, local package reference to this repo
 - `swift test`: 68 tests in 8 suites pass.
 - Demo app built with `xcodebuild` and run on an iPhone 17 Pro Simulator (iOS 27.2); the screenshots in `Demo/Screenshots/` are from that run (a 4×4-pixel capture artefact in each top-left corner was painted white).
 - `scripts/agent-build.sh` run against the demo app: exit 0 on a clean build, exit 1 with the three errors on the broken one, exit 64 with `EVIDENCE_REPO` unset or pointing nowhere.
-- CI on GitHub’s `xcode-27` runner image (package build and tests, CLI exit codes, demo-app build; the log prints the Xcode version): (added after the first run)
+- CI on GitHub’s `xcode-27` runner image (package build and tests, CLI exit codes, demo-app build; the log prints the Xcode version): passing on Xcode 27.1 (27A9275), 68 tests in 8 suites, [run 48810864340](https://github.com/rajatslakhina/xcode-build-evidence-article-demo/actions/runs/48810864340).
 
 ## Sources
 
