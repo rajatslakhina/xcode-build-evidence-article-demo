@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+      - name: Build (warnings as errors)
+        run: swift build -Xswiftc -warnings-as-errors
+      - name: Test
+        run: swift test
+      - name: CLI exit codes and output
+        run: |
+          set +e
+          S=Sources/BuildEvidenceSamples/Samples
+          swift build -q --product build-evidence || exit 1
+          swift run -q build-evidence $S/xcodebuild-success.log > out.txt; test $? -eq 0 || exit 1
+          swift run -q build-evidence $S/xcodebuild-linker-error.log > out.txt; test $? -eq 1 || exit 1
+          grep -q "undefined symbol: _be_missing_checkout_symbol" out.txt || exit 1
+          printf 'CompileSwift normal arm64 A.swift\n' | swift run -q build-evidence - > out.txt; test $? -eq 2 || exit 1
+          swift run -q build-evidence no-such.log 2> /dev/null; test $? -eq 64 || exit 1
+
+  demo-app:
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: xcodebuild -version
+      - name: Build the demo app for the iOS Simulator
+        run: xcodebuild -project Demo.xcodeproj -scheme Demo -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

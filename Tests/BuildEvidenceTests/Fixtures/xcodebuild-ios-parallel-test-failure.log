@@ -1,0 +1,465 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -scheme Cart-Package -destination id=00000000-0000-0000-0000-000000000000 -derivedDataPath /src/DerivedData -parallel-testing-enabled YES
+
+Resolve Package Graph
+2026-12-11 20:00:07.053 xcodebuild[69889:5250058] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+
+
+Resolved source packages:
+  Cart: /src
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'CartTests-product' in project 'Cart'
+        ➜ Explicit dependency on target 'Cart' in project 'Cart'
+    Target 'Cart' in project 'Cart' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 82775af8a567564161b46c2af1c5378b
+Build description path: /src/DerivedData/Build/Intermediates.noindex/XCBuildData/82775af8a567564161b46c2af1c5378b.xcbuilddata
+CreateBuildDirectory /src/DerivedData/SDKExplicitPrecompiledModules
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/ModuleCache.noindex
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/ModuleCache.noindex
+
+CreateBuildDirectory /src/DerivedData/CompilationCache.noindex
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/CompilationCache.noindex
+
+CreateBuildDirectory /src/DerivedData/Build/Products
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Products
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /src/.swiftpm/xcode
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+CreateBuildDirectory /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks
+    cd /src/.swiftpm/xcode
+    builtin-create-build-directory /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.modulemap (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.modulemap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyStaticMetadataFileList (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/empty-CartTests.plist (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/empty-CartTests.plist
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_const_extract_protocols.json (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-OutputFileMap.json (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.LinkFileList (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftConstValuesFileList (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_const_extract_protocols.json (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftConstValuesFileList (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.LinkFileList (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-OutputFileMap.json (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyStaticMetadataFileList (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyMetadataFileList (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyMetadataFileList
+
+MkDir /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    /bin/mkdir -p /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyMetadataFileList (in target 'Cart' from project 'Cart')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyMetadataFileList
+
+Copy /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/Cart.modulemap /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.modulemap (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.modulemap /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator
+
+SwiftDriver Cart normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Cart' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Cart -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-Swift.h -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-8ZOI5DZMJUOSSO21PBGZHCLJ8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-GMHXLH47DB07LT72IVNAB3FY.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Cart (in target 'Cart' from project 'Cart')
+
+SwiftCompile normal arm64 (in target 'Cart' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    
+
+SwiftCompile normal arm64 Compiling\ Cart.swift /src/Sources/Cart/Cart.swift (in target 'Cart' from project 'Cart')
+
+SwiftCompile normal arm64 /src/Sources/Cart/Cart.swift (in target 'Cart' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-SwiftPerFileCompile Cart.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Cart (in target 'Cart' from project 'Cart')
+
+SwiftDriver\ Compilation\ Requirements Cart normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Cart' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Cart -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-Swift.h -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/Cart-Swift.h /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-Swift.h (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-swiftHeaderTool -arch arm64 /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-Swift.h -o /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/Cart-Swift.h
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftdoc (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.abi.json (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftsourceinfo (in target 'Cart' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver CartTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name CartTests -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Cart.swift (in target 'Cart' from project 'Cart')
+
+SwiftDriver\ Compilation Cart normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Cart' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name Cart -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios15.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart-Swift.h -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.o normal (in target 'Cart' from project 'Cart')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0-simulator -r -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_lto.o -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.swiftmodule -o /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.o
+
+ExtractAppIntentsMetadata (in target 'Cart' from project 'Cart')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Cart --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 15.0 --bundle-identifier be-par.Cart --output /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.appintents --target-triple arm64-apple-ios15.0-simulator --binary-file /src/DerivedData/Build/Products/Debug-iphonesimulator/Cart.o --dependency-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart_dependency_info.dat --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftFileList --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyMetadataFileList --static-metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Cart.DependencyStaticMetadataFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/Cart-t.build/Objects-normal/arm64/Cart.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-11 20:00:08.450 appintentsmetadataprocessor[70027:5251134] Starting App Intents metadata extraction
+2026-12-11 20:00:08.516 appintentsmetadataprocessor[70027:5251134] Extracted no relevant App Intents symbols, skipping writing output
+
+ProcessInfoPlistFile /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Info.plist /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/empty-CartTests.plist (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-infoPlistUtility /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/empty-CartTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-4XIE30M4L5XPB7E9C23NVQPCM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrauth-1THOUBTLPRZ6KEB6AIYDROJ3I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-BN2KQ62Y5OU3X9JS1V69KDGMS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-BAWRDGOZJ9QFDGUUSMQVY49EZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-AWF29A0KONGWUMYG4047FCJAO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-47HDAKK7432L8MGX2MCBTEJZQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-24N86G3HPE6C1T5V0LHAHPGDA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-34HBRP1JE0BYDZOSGL3SMJAE0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-6OV57D8UV095RBQC4XXMEK1DV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-64VVVWWXRYTT8GFE0EOGZ2KK6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-5KF6LABCWJP6AHIH931LS0P39.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-8B85I4VEQHS1NDU52EJ20PSBA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/string_h-81J85OE6HFQFCYR10ZJA7LODL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/sys_types-9CWIP1GNAB4UN2QL81344R0PT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-1S71HCHXBO30FDSZX363FPZUF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-MTBZZ1E6CXOSVLRXI5OYZ8QB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-74BI44KA0BA6CC92PC7XCOU32.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-722DOPE6NC3YV4HZGIXX7W8B1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-DA7PDV9DQGIFZK2RE601LOL05.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Darwin-6VQWB4CTYN2HYYWM72EQIKXWC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/simd-4S8NNLYH6TDVQYQBU0U4YEFCN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-BUSNOULC0EAFZABXNCMJ9UWUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/MachO-AU7W7ZHK76HEQ5UNOBP22PXRS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_object-2FL9XLYAHEJFFYP0M6E2XFPLN.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/Testing-WQ3X60JYSYWJ.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Spatial-LKTUYDU56B1APWEA577SYUGR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-37J4RLOX1CFJ6RQ9Q5P2BRH4M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Dispatch-A91XOQE2C9VGGGSNT98C317MU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/XPC-8UYNMDKWHZU5LKYUQUFR6JS2Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-EYUINTE4LRLIVFYCVUZWOWOY1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os-1T457TQZ4081TKU7ZNMQ9WQR5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Security-EB5L15J9LPKJ0WATCCGQ2YLQ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-8KNAS7OQEEAJ15CJN2PRPUXJG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-6X6LDXZL35GDY2WRRHDUZ2W8X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Foundation-1Y7WEUN3OSOL2WSHT5E55ICRF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreText-EQ0VDO0HQ02QJ32RXG6NRKC0M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ImageIO-8A0C0ND57EMTC3G2S607S28GW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-37UNUIQB8J0YV207P4ZIUJACD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/FileProvider-B9KIMJ3RUBE7O5G7CSXPBL2XY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Symbols-2T9I8FC69R3F5OTA506R3X3IE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-TW4WVWRMWE5EMXDLARBKC0PK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Accessibility-BOL92ACV25XVBBSMM9ZUGRQB8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/OSLog-CI8BOT039DWJD8UCCZ4IHKZBY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/DataDetection-1CX19DIRND1NTUUP3TXIQVHW0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-D9D16IIYRG85M25O3KNVM2EL4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-6UJ2KH54676NL0K38G97ZY1BY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-3MBTOQYTK5XLLYKCBLGFY0IZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/IOSurface-2TYBNOE1X5MFEEF0P2XOJGHIM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-5AEDY3HSGZWAXJ6EV21ULU2FH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-17ZWWDBUMBGEJSMC56XFKJ18P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Metal-CUW1VG4BNMG7TKQFKA76LZPJ2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-72CPZXQKB5J1PZXVJPI2SSWWU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-3V0H38UUUFEUJS5JOKTWS2OSP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-N1WDEHGWO2ENVN8TPW4XKZ8T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreImage-BS21DYQVXHG9Q33EP94VPJTJV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-9PB9AE4CV7UEZK01C2WXF6AI5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UIKit-DSJVWWNRX79HO5GCVIHK9TCP0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-66SL3S1SSVYXCP97QCEEO5OKK.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-AVHRVZI1HJ6U.swiftmodule
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-E4FLP8AJ5S20KEOGHN6PLDIZZ.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-20J7M2HX89M6W.swiftmodule
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ CartTests (in target 'CartTests-product' from project 'Cart')
+
+SwiftCompile normal arm64 (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    
+
+SwiftCompile normal arm64 Compiling\ CartXCTests.swift /src/Tests/CartTests/CartXCTests.swift (in target 'CartTests-product' from project 'Cart')
+
+SwiftCompile normal arm64 /src/Tests/CartTests/CartXCTests.swift (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-SwiftPerFileCompile CartXCTests.swift
+
+SwiftCompile normal arm64 Compiling\ CartSwiftTests.swift /src/Tests/CartTests/CartSwiftTests.swift (in target 'CartTests-product' from project 'Cart')
+
+SwiftCompile normal arm64 /src/Tests/CartTests/CartSwiftTests.swift (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-SwiftPerFileCompile CartSwiftTests.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for CartTests (in target 'CartTests-product' from project 'Cart')
+
+SwiftDriver\ Compilation\ Requirements CartTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name CartTests -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.abi.json (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftdoc (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftsourceinfo (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling CartSwiftTests.swift (in target 'CartTests-product' from project 'Cart')
+
+SwiftDriverJobDiscovery normal arm64 Compiling CartXCTests.swift (in target 'CartTests-product' from project 'Cart')
+
+SwiftDriver\ Compilation CartTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'CartTests-product' from project 'Cart')
+    cd /src/.swiftpm/xcode
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name CartTests -Onone @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name be_par -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -working-directory /src/.swiftpm/xcode -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/CartTests normal (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -Xlinker -bundle -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/src/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -Fsystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -Fsystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks @/src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @loader_path/../.. -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @loader_path/../Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_lto.o -Xclang-linker -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_dependency_info.dat -link-objc-runtime -profile-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -Xlinker -no_adhoc_codesign -o /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/CartTests -no-stdlib-rpath
+
+CopySwiftLibs /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/CartTests --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Frameworks --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/PlugIns --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/SystemExtensions --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name CartTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.0 --bundle-identifier be-par.CartTests --output /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest --target-triple arm64-apple-ios17.0-simulator --binary-file /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/CartTests --dependency-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests_dependency_info.dat --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftFileList --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyMetadataFileList --static-metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyStaticMetadataFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/Objects-normal/arm64/CartTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-11 20:00:13.225 appintentsmetadataprocessor[70290:5252275] Starting App Intents metadata extraction
+2026-12-11 20:00:13.226 appintentsmetadataprocessor[70290:5252275] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+AppIntentsSSUTraining (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Info.plist --temp-dir-path /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/ssu --bundle-id be-par.CartTests --product-path /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest --extracted-metadata-path /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Metadata.appintents --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Cart.build/Debug-iphonesimulator/CartTests-p.build/CartTests.DependencyMetadataFileList --source-file /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest/Info.plist --archive-ssu-assets
+2026-12-11 20:00:13.271 appintentsnltrainingprocessor[70291:5252276] Parsing options for appintentsnltrainingprocessor
+2026-12-11 20:00:13.272 appintentsnltrainingprocessor[70291:5252276] Starting AppIntents SSU YAML Generation
+2026-12-11 20:00:13.273 appintentsnltrainingprocessor[70291:5252276] No AppShortcuts found - Skipping.
+
+CodeSign /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der --strip-disallowed-xattrs /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest
+
+RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    builtin-RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest
+
+Touch /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest (in target 'CartTests-product' from project 'Cart')
+    cd /src
+    /usr/bin/touch -c /src/DerivedData/Build/Products/Debug-iphonesimulator/CartTests.xctest
+
+PruneExplicitPrecompiledModules /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /src/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-11 20:01:37.840 xcodebuild[69889:5250058] [MT] IDETestOperationsObserverDebug: 84.480 elapsed -- Testing started completed.
+2026-12-11 20:01:37.841 xcodebuild[69889:5250058] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-11 20:01:37.841 xcodebuild[69889:5250058] [MT] IDETestOperationsObserverDebug: 84.480 sec, +84.480 sec -- end
+
+Test session results, code coverage, and logs:
+	/src/DerivedData/Logs/Test/Test-Cart-Package-2026.12.11_20-00-07-+0000.xcresult
+
+Failing tests:
+	CartXCTests.testDiscountTenPercent()
+	discountRoundsDown()
+	discountNeverNegative(pence:)
+	discountNeverNegative(pence:)
+
+** TEST FAILED **
+
+Testing started
+Test suite 'CartXCTests' started on 'Clone 1 of be-par-test - xctest (70472)'
+Test case 'CartXCTests.testDiscountTenPercent()' failed on 'Clone 1 of be-par-test - xctest (70472)' (1.114 seconds)
+Test case 'CartXCTests.testSubtotal()' passed on 'Clone 1 of be-par-test - xctest (70472)' (0.001 seconds)
+Test case 'emptyCartIsFree()' passed on 'Clone 1 of be-par-test - xctest (70472)' (0.000 seconds)
+Test case 'totalIncludesVAT()' passed on 'Clone 1 of be-par-test - xctest (70472)' (0.001 seconds)
+Test case 'discountNeverNegative(pence:)' failed on 'Clone 1 of be-par-test - xctest (70472)' (0.004 seconds)
+Test case 'discountNeverNegative(pence:)' failed on 'Clone 1 of be-par-test - xctest (70472)' (0.005 seconds)
+Test case 'discountRoundsDown()' failed on 'Clone 1 of be-par-test - xctest (70472)' (0.005 seconds)

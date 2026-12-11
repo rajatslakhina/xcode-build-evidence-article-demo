@@ -1,0 +1,1069 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Demo.xcodeproj -scheme Demo -destination "generic/platform=iOS Simulator" -derivedDataPath /src/DerivedData CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  BuildEvidence: /src @ local
+
+2026-12-11 13:39:52.540 xcodebuild[17082:541176] [MT] IDESchemeActionsInvocationRecord: Device <DVTiOSDeviceSimulatorPlaceholder: 0x776f961cc0 (Any iOS Simulator Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (4 targets)
+    Target 'Demo' in project 'Demo'
+        ➜ Explicit dependency on target 'BuildEvidence-product' in project 'BuildEvidence'
+    Target 'BuildEvidence-product' in project 'BuildEvidence'
+        ➜ Explicit dependency on target 'BuildEvidence' in project 'BuildEvidence'
+        ➜ Explicit dependency on target 'BuildEvidence_BuildEvidence' in project 'BuildEvidence'
+    Target 'BuildEvidence' in project 'BuildEvidence'
+        ➜ Explicit dependency on target 'BuildEvidence_BuildEvidence' in project 'BuildEvidence'
+    Target 'BuildEvidence_BuildEvidence' in project 'BuildEvidence' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 6a54ce6a01ec582ae453286d1d3b2367
+Build description path: /src/DerivedData/Build/Intermediates.noindex/XCBuildData/6a54ce6a01ec582ae453286d1d3b2367.xcbuilddata
+CreateBuildDirectory /src/DerivedData/SDKExplicitPrecompiledModules
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/CompilationCache.noindex
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/CompilationCache.noindex
+
+CreateBuildDirectory /src/DerivedData/ModuleCache.noindex
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/ModuleCache.noindex
+
+CreateBuildDirectory /src/DerivedData/Build/Products
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Products
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /src/Demo.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+CreateBuildDirectory /src/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders
+
+CreateBuildDirectory /src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml
+    cd /src/Demo.xcodeproj
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks
+    cd /src/Demo.xcodeproj
+    builtin-create-build-directory /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/empty-Demo.plist (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/empty-Demo.plist
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.LinkFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-OutputFileMap.json (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_const_extract_protocols.json (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftConstValuesFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.LinkFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftConstValuesFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_const_extract_protocols.json (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-OutputFileMap.json (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyStaticMetadataFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyMetadataFileList (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-target-headers.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-target-headers.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-x86_64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-arm64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-x86_64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-arm64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/BuildEvidence_BuildEvidence.DependencyMetadataFileList (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/BuildEvidence_BuildEvidence.DependencyMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/empty-BuildEvidence_BuildEvidence.plist (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/empty-BuildEvidence_BuildEvidence.plist
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/BuildEvidence_BuildEvidence.DependencyStaticMetadataFileList (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/BuildEvidence_BuildEvidence.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_const_extract_protocols.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftConstValuesFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.LinkFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-OutputFileMap.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_const_extract_protocols.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_const_extract_protocols.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftConstValuesFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.LinkFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.LinkFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-OutputFileMap.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-OutputFileMap.json
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.modulemap (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.modulemap
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyStaticMetadataFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyMetadataFileList (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    write-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyMetadataFileList
+
+MkDir /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app (in target 'Demo' from project 'Demo')
+    cd /src
+    /bin/mkdir -p /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app
+
+MkDir /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /bin/mkdir -p /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle
+
+Copy /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/BuildEvidence.modulemap /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.modulemap (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.modulemap /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator
+
+ProcessInfoPlistFile /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle/Info.plist /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/empty-BuildEvidence_BuildEvidence.plist (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-infoPlistUtility /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence_BuildEvidence-b.build/empty-BuildEvidence_BuildEvidence.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle/Info.plist
+
+CpResource /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle/Samples /src/Sources/BuildEvidence/Samples (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /src/Sources/BuildEvidence/Samples /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle
+
+RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle
+
+Touch /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle (in target 'BuildEvidence_BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /usr/bin/touch -c /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle
+
+SwiftDriver BuildEvidence normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver BuildEvidence normal arm64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-5THVNTEBBRW0D6216O6VG4R6E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-68GJ2TR74MO50DF1NTGYLB0FR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-338M0CA50FKYPIPPJSJOMZQFX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-1WXFF09X3KHCWZZVZOCRFXIQP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-ENWQ9L43WOQ6LYGIP5I08JZRE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-CKW8ORMH2D7U8TO3H62OH41HP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-5YQY4FDYGK4TRV6Q7VCPAOL6Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-A09AVFO9HIT73IDRUM047N5LG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-DAY1DYGXHRCACYZLFTN3MFLQU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrauth-BF6A06RDCE3E8RRVFM50XTK8C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-31PSOPHZ3ICHQA6LRGFR5NHC3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-BQAMZFPKWH3AVENH7FJWI42IW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-4NLEO0UNVARO3ZPSS2NCN1IUI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-A8TMZX39ODYPQ3C53E1URJATK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrauth-60LXI4KD0U1L8U2OKIP5N0S35.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-9BFMNCDAK6V0TBLFE7QC3WHI3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-3LWQWVU9718NL3CLFGVGQI8JX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-ARPWA8GU9L0UV8H8UFGVZ1TET.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-DRG6V1YTVTBAE210ZWHQTH2Q7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-8GJOXBYBO0EHJXK8LG03NBWYY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-8APL6JEEFTJ0IR2OOPTMCK2US.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-6Z2LD4HWTQZUUGEV1VYP4FM6J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-7D6L54ZDZWFUMS74EHL9TAUX5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-8F8RA1JRP2WCH2W3MK7W2PAJ7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/string_h-ETQLI61QZ6VYK4M156X86UQDG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/sys_types-46M2P06GUF8RA2U3SMN9CEOYB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-4S4RKOZWYJ2OPIB4T203JU6IL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/string_h-ET5G0VRFCRSTDPGWM2AB8H99U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-8QBDTHUK49SC4EJT8XLMVJ11A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/sys_types-86AMGCQH4Q4WSV0KZ17I9E7AV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-5P6M5Q5EELR3GD2GPDP318B70.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-VJJCCUK52WQPTZWPG5N6BI0F.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-CD3KLIEGLCY9G9P4K6YM407IZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-AKHL0TQTL82W4LTXQ6R6IRPKH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Darwin-7FS5URHDDRF6VVORRIMIATO5G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Darwin-5P2VUYMXCG5AGAPJUGLIFTFZB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-7I9RKEGCFKQUR62X35LRT38IT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-1A5VMRUOHES07JPO65B1MXLFW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_object-1DKHIIM6570I0M8RH7Q7RWZUY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/os_object-10IGERZ0XI8YSU0K8I0SLAMBY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-6127IGW9OT17BWB1WOJCQ7ZUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-6H2DY7PTHEN9JCXPOSNGZMSPO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Dispatch-2XVWYYGQ2D39VNQV8ECJPUJON.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Dispatch-ARPKEPXF1PMUOY3ECXO4BIU4S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-BMIEXRKMJR0E5KR93OJ61GE4W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/XPC-AY5WKFBHHI0ANYGNIW8JK0J90.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-CJDLR65FT2ZMEAFI8P7VFHJC9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/XPC-EC54BCY3MSABGGQNXN5CXF27L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-26EC1K7XBKVMFZZ2RJMM8JGZ6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Security-43EVIECHD0JZ91RSO9M3J5BQO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-1U6OCD8EPAEJ6CK4ATWWFO98X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Security-2Y0AXG9JDF8IJPFHR27KL2C6E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Foundation-EAR4BWSI4FC0KN790VDEJV97E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Foundation-BRBST3PQOHLI75SSH42HUPYPR.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ BuildEvidence (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    
+
+SwiftCompile normal x86_64 Compiling\ Samples.swift /src/Sources/BuildEvidence/Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile Samples.swift
+
+SwiftCompile normal x86_64 Compiling\ UTF8Truncation.swift /src/Sources/BuildEvidence/UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile UTF8Truncation.swift
+
+SwiftCompile normal x86_64 Compiling\ Diagnostic.swift /src/Sources/BuildEvidence/Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile Diagnostic.swift
+
+SwiftCompile normal x86_64 Compiling\ resource_bundle_accessor.swift /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile resource_bundle_accessor.swift
+
+SwiftCompile normal x86_64 Compiling\ BuildLogParser.swift /src/Sources/BuildEvidence/BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile BuildLogParser.swift
+
+SwiftCompile normal x86_64 Compiling\ EvidencePacker.swift /src/Sources/BuildEvidence/EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile EvidencePacker.swift
+
+SwiftCompile normal x86_64 Compiling\ EvidenceBudget.swift /src/Sources/BuildEvidence/EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile EvidenceBudget.swift
+
+SwiftCompile normal x86_64 Compiling\ CommandOptions.swift /src/Sources/BuildEvidence/CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal x86_64 /src/Sources/BuildEvidence/CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile CommandOptions.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ BuildEvidence (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    
+
+SwiftCompile normal arm64 Compiling\ EvidenceBudget.swift /src/Sources/BuildEvidence/EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile EvidenceBudget.swift
+
+SwiftCompile normal arm64 Compiling\ resource_bundle_accessor.swift /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile resource_bundle_accessor.swift
+
+SwiftCompile normal arm64 Compiling\ EvidencePacker.swift /src/Sources/BuildEvidence/EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile EvidencePacker.swift
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for BuildEvidence (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriver\ Compilation\ Requirements BuildEvidence normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for BuildEvidence (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriver\ Compilation\ Requirements BuildEvidence normal arm64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ UTF8Truncation.swift /src/Sources/BuildEvidence/UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile UTF8Truncation.swift
+
+SwiftMergeGeneratedHeaders /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/BuildEvidence-Swift.h /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-Swift.h /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-Swift.h (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-swiftHeaderTool -arch arm64 /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-Swift.h -arch x86_64 /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-Swift.h -o /src/DerivedData/Build/Intermediates.noindex/GeneratedModuleMaps-iphonesimulator/BuildEvidence-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftdoc (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.abi.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftDriverJobDiscovery normal x86_64 Compiling UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftdoc (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.abi.json (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftsourceinfo (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftsourceinfo (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ Samples.swift /src/Sources/BuildEvidence/Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile Samples.swift
+
+SwiftCompile normal arm64 Compiling\ CommandOptions.swift /src/Sources/BuildEvidence/CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile CommandOptions.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 Compiling\ BuildLogParser.swift /src/Sources/BuildEvidence/BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile BuildLogParser.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling EvidenceBudget.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 Compiling\ Diagnostic.swift /src/Sources/BuildEvidence/Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftCompile normal arm64 /src/Sources/BuildEvidence/Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-SwiftPerFileCompile Diagnostic.swift
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriver Demo normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver Demo normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling UTF8Truncation.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal arm64 Compiling CommandOptions.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal arm64 Compiling Diagnostic.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal arm64 Compiling BuildLogParser.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-2ZUZ7RCB85FRW02HSTRIQADP5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-405S5ISZW3L3UVDBZY060HUYW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-3JTBHL0OQ3QOWTFQ7BQ1J48BY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrauth-DMKYIDKOIQ59KLR5DQ2S5AMYT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-5BMP8NI5AUEIJAWHVW8TOVGHY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-BLFR05L8EKZCXBEBCP93R91JH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-EG0OH60JD1T4APA39N8MKSLUO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdbool-AACR19RYGTTYXKTVPE2DV28YL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrauth-5GENNCV8UH2NA3TV3BKFCBS2T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-21ZRWG19G5LBJ2XHOAUQAGI9H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ptrcheck-6FDOQLH2JXSOH9A7BPPW3APVO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftShims-5KS93MEN04WCV01BICE0LVNNL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-C3ZDTU484FBJPXC0TQU6YKIVI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-G9GCIVPPXUKA5IXYXZT6NTQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_AvailabilityInternal-901OD6FK1FCOCV785960WXVYG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-BFN4RXOU642PEMKMUWIK7P35I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdarg-7CO10ALZX8ITQQ7Q10BCS62VZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/DeveloperToolsSupport-TS83RNCAD3OYSVYCX96YUZ66.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stddef-44TMK6LDIRC1I1U6AFV62UIDT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-616OFW4L4L8W68THH2NT1B9IH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_float-DY41H8CLBXTP99UBMEIGCVTME.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-PWJXG1MI0LJ2QMIF20HPVKT6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-7YSYXGABV8YUDOS1AGUE9PA8E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation1-2XNBMPHHYDWLF2SKGTHRG3K04.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/string_h-1T73INJEEEOUDNW9ZY3WPDG6M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/sys_types-BAJ8F8Y63UHML8VBAAQFNF0I2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-9D8S1JASS15YILDLL0Y6V6MLB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-1E0YT6QOPDCZCOYFTU88OXOEG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation2-BSTNDIAEVAU3BRO7ZQS8AENKW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_limits-9MJUATGGZFMIA04S6FIL6ES8U.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Compiling resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal arm64 Compiling resource_bundle_accessor.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal arm64 Compiling Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Samples.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-5L9SDR4I502TPKX8ZJVE4FZ9Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-BR89MGAUFL4JGBH9XRLTN1CWT.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Compiling EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriver\ Compilation BuildEvidence normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/Binary/BuildEvidence.o normal x86_64 (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -r -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_lto.o -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.swiftmodule -o /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/Binary/BuildEvidence.o
+
+SwiftDriverJobDiscovery normal arm64 Compiling EvidencePacker.swift (in target 'BuildEvidence' from project 'BuildEvidence')
+
+SwiftDriver\ Compilation BuildEvidence normal arm64 com.apple.xcode.tools.swift.compiler (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src/Demo.xcodeproj
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -parse-as-library -module-name BuildEvidence -Onone @/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList -DSWIFT_PACKAGE -DDEBUG -DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE -DXcode -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /src/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -package-name success -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_const_extract_protocols.json -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/DerivedSources -Xcc -DSWIFT_PACKAGE -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence-Swift.h -working-directory /src/Demo.xcodeproj -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/Binary/BuildEvidence.o normal arm64 (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -r -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.LinkFileList -nostdlib -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_lto.o -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.swiftmodule -o /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/Binary/BuildEvidence.o
+
+CreateUniversalBinary /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.o normal arm64\ x86_64 (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/Binary/BuildEvidence.o /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/Binary/BuildEvidence.o -output /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.o
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/string_h-23NV899E7Q72LAHDR19QSQ698.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_tgmath-1LZG89I3M77F1WNPCZZBRDHPI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdint-BYULQP5TV3BAT3B54T8B3PCIO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/sys_types-C8W42LJYAAXCUIW1T7RM3TLRN.pcm
+
+ExtractAppIntentsMetadata (in target 'BuildEvidence' from project 'BuildEvidence')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name BuildEvidence --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.0 --bundle-identifier success.BuildEvidence --output /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.appintents --target-triple arm64-apple-ios17.0-simulator --target-triple x86_64-apple-ios17.0-simulator --binary-file /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence.o --dependency-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence_dependency_info.dat --dependency-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence_dependency_info.dat --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftFileList --source-file-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftFileList --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyMetadataFileList --static-metadata-file-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/BuildEvidence.DependencyStaticMetadataFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/arm64/BuildEvidence.SwiftConstValuesFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/BuildEvidence.build/Debug-iphonesimulator/BuildEvidence-t.build/Objects-normal/x86_64/BuildEvidence.SwiftConstValuesFileList --force --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-11 13:39:57.423 appintentsmetadataprocessor[17230:541957] Starting App Intents metadata extraction
+2026-12-11 13:39:57.519 appintentsmetadataprocessor[17230:541957] Extracted no relevant App Intents symbols, skipping writing output
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-4ML14TBEIBREMGQLL9EQIIAY2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-8WVBF6T9ARBVIA53ID0WEFFZH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_intrinsics-GYE20A4UMWIKSEKJLHACZGDA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_DarwinFoundation3-CT80VL2SD8X2P0XLHD2IXE9F0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_stdatomic-9FCO0MQPALV654TK2OU0BE0L5.pcm
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Demo.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_dependency_info.dat -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/Demo.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_dependency_info.dat -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/__preview.dylib
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/BuildEvidence_BuildEvidence.bundle /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /src/DerivedData/Build/Products/Debug-iphonesimulator/BuildEvidence_BuildEvidence.bundle /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Darwin-CKIFF06166UAH943EAOTDD389.pcm
+
+ProcessInfoPlistFile /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Info.plist /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/empty-Demo.plist (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-infoPlistUtility /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/empty-Demo.plist -producttype com.apple.product-type.application -genpkginfo /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -scanforprivacyfile /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/BuildEvidence_BuildEvidence.bundle -o /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Info.plist
+
+CreateUniversalBinary /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/__preview.dylib normal arm64\ x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/__preview.dylib /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/__preview.dylib -output /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/__preview.dylib
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_Builtin_inttypes-37FZLOLJFQ9SHRXPM7Y7D63J7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Darwin-2RBQKQEMT6MQXN8WAFQNWG1MK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/simd-8CRRQY0KJZVD42BYZ7FNMXICL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/MachO-B1IQNXGVU8B7RWYYA69F0F2OM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-3BE16EHBHQMJ0WAWJC07S9HJP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/simd-ATVDD12LGC6I4S2CJPZDE2VWT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/os_object-9KZQE0VRE6G9WPQ0LWK1G7LJ3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/MachO-8PHZ6SSA1JHZ9CVKVPODTVJCU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ObjectiveC-7073SF8HRUK4HQR90RTGJ957V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-713PI85LQJZUMH54S683UXIA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Dispatch-4T728M60U31ONH6Y2R0JXGJWS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_object-756F7T2O4IED25EMKL8LMWCMQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Spatial-3FG31IDFUZZCUJ1ASTERT0PW6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os_workgroup-DJMPCY681047IQVHMM9X3V5DY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/XPC-239UQFBFB3FBCM36W5BZ4GOZ7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-D9LUP6DRN6M6YIHTMWJV33RZ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Dispatch-BPGN487TROROWL7NH5KKNP63A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Spatial-CFW7UFOZD3BWCKCJ3TI70YLZO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/os-9HR19WEY04EWGBWPZCSLJUUWR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Security-7297C0P1JP9JRKVS0IJO04SJ2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-3EOIY71J27UVIONWX31ILTXQN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-DC1G4AK65TQT3IHW4L21M10E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-1FBBJNHHYFZV159E6T8ZFYA0Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreFoundation-9NRT8U5GJ0HK8LEDL7J4O5QIR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/XPC-6S27RJ15FEC29N64QXNWSS244.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-7128396CG08X1TPGL84D0IK4T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Foundation-8BHZXOD2MTQV40DN6LR15XEIG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/os-4DSNIAM230GJ06VPY0VKEQSSC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/ImageIO-ANZ62CGQGYTYNLTUODT5QQQ0T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreText-X744YJR7YVVDYFOCD6F1OGW5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CFNetwork-D3PTJWK5JA57LIMHEA9GAWWV4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreAudioTypes-DSAI0J13UDD3AYVAE8CUBH88M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Security-64Z75O8GCP7Z0LG5MIUDVHZZ4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreGraphics-1XSDFBESDB4VSR5U6RFMADW01.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreAudio-8DPJ49G4I6OIZHXLSS1KKTFJH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Foundation-CXWCIPH2474ONC4YIFL78I1PT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/ImageIO-AABINM29ZNT5ARARLXQJ3E2DG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreText-4FOM7DENE2S52FDG0SK2HRYTS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/FileProvider-5JKRUB4HLPXSODSD4JYMEZGT6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreData-D7J0HX1BIFF29LD40VWO3D26U.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Symbols-F51KET7JJHLZOH5JHOFLCTS88.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-6N7E15L7MU0L6QSTSBFMW3GT0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-C21Q61G7NO7QD09CAL1BGDCZA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/DataDetection-DB9AS8QIVB06G6KMH8JCWELFS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/OSLog-DK5CULBU0Y7E6JSXCMZQL4ZBA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/IOSurface-1JZE8JNWKK471NZRVOMQ0YFL2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Accessibility-6UZKMPOKNXYP8H5EEMRNVEQEN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-78AEJNRB14ADXLTQ2YN29ODP1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-C1U6VPEY2H3LR317SLUDK9QT9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-90VCVQ9X90KXU6LZTRJIQ4LGD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-DRUWSVJSRWDTTXL3S26601WDR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-8A8QKA10RXRP8TRCUNIBHFIVC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/Metal-GG8XXK01G7PDAMJ3DK5DHB7O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UIUtilities-BU0JBFV1WYJEW3FIHIUS3H2S5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Accessibility-78NMNOJ70LHF7QRKXGF3HNT8J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreData-DMOFVFI4DG3J15ZTBQ27JN7WG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/_LocationEssentials-AW4YI939CLQ8LFR7BW2R19UFK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-2ZRVZ89SG6T1ZA1BXWP8KHUTM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/FileProvider-9R2F6C09ZBM3LX4C8911BOGF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/DataDetection-C1KE3IJI51T16MB8WKOPRQ2A2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreTransferable-C02VY44DLKK509RDV97RD9JH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UserNotifications-1TA68SVMHMOY37OMHXFH533VE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Symbols-7IW575WD0BMTWXAO27TUKM624.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/OpenGLES-2O410ANVJQLGX5R4C9N7GZT3K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-DZR9JC1TESA5QU0HZGGQYPFQ8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/IOSurface-E536RSKNQT5SA9A8P18YTJXN7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/OSLog-3E34UI02CHHZ1CLDNR9AA1WEB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreLocation-8NCJH6YRQLN5Q38CVEQZ5OFFZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-106LTTO7KN4SZ1TRRJXHHNA41.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/Metal-9K4LFFBKCL3ORYSQTZJJ5209C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreMotion-6OBOP6746QY2HJ1T5WHOXBFP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-BS4OB03YR1MY2AM30SJHX6XKQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-AN3O1C16JMPEOOE8HQGYFAP2G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreImage-BCEF4PXCU09XWJ6KAJ0VD4MCQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreVideo-5M2WI8H7QT6H4GRACYHAGFRST.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-BHY7NYF9IB4BS741VGXHO1SY7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/UIKit-4JB3CZHGJIBNZZK5JNRTLX4EF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreMedia-I2G3YMY10RF0J8DUC5733H6I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/CoreImage-3LE2KEOW7K4CW775HDP6N1MBC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/QuartzCore-657V4VRCT6IVQ1KV9JXVB0SN2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftUICore-6AEZ88UMPG3OYVT256ICQBVGF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/UIKit-3BU297FBD7KQ0G89V8ALZ9VZA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-D6A6LUY60YO41PMJDI8K4DLEV.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ Demo (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    
+
+SwiftCompile normal x86_64 Compiling\ DemoApp.swift /src/Demo/DemoApp.swift (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal x86_64 /src/Demo/DemoApp.swift (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftPerFileCompile DemoApp.swift
+
+SwiftCompile normal x86_64 Compiling\ EvidenceDemoView.swift /src/Demo/EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal x86_64 /src/Demo/EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftPerFileCompile EvidenceDemoView.swift
+
+SwiftExplicitDependencyGeneratePcm arm64 /src/DerivedData/SDKExplicitPrecompiledModules/SwiftUI-8IQB8UB0KOWAMV2GQYCKKLJ0H.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for Demo (in target 'Demo' from project 'Demo')
+
+SwiftDriver\ Compilation\ Requirements Demo normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftdoc (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.abi.json (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftsourceinfo (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ EvidenceDemoView.swift /src/Demo/EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal arm64 /src/Demo/EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftPerFileCompile EvidenceDemoView.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Demo (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal arm64 (in target 'Demo' from project 'Demo')
+    cd /src
+    
+
+SwiftCompile normal arm64 Compiling\ DemoApp.swift /src/Demo/DemoApp.swift (in target 'Demo' from project 'Demo')
+
+SwiftCompile normal arm64 /src/Demo/DemoApp.swift (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-SwiftPerFileCompile DemoApp.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Demo (in target 'Demo' from project 'Demo')
+
+SwiftDriver\ Compilation\ Requirements Demo normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftsourceinfo (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftsourceinfo /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.abi.json /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.abi.json (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.abi.json /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.swiftmodule /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.swiftdoc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftdoc (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftdoc /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+SwiftMergeGeneratedHeaders /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/Demo-Swift.h /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-Swift.h /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-Swift.h (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-swiftHeaderTool -arch arm64 /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-Swift.h -arch x86_64 /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-Swift.h -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/Demo-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling DemoApp.swift (in target 'Demo' from project 'Demo')
+
+SwiftDriverJobDiscovery normal arm64 Compiling DemoApp.swift (in target 'Demo' from project 'Demo')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+
+SwiftDriver\ Compilation Demo normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target x86_64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/x86_64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo.debug.dylib normal x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -filelist /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.LinkFileList -install_name @rpath/Demo.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling EvidenceDemoView.swift (in target 'Demo' from project 'Demo')
+
+SwiftDriver\ Compilation Demo normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Demo -Onone @/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList -DDEBUG -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios17.0-simulator -g -module-cache-path /src/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /src/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /src/DerivedData/Build/Products/Debug-iphonesimulator -F /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F /src/DerivedData/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64 -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /src/DerivedData/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /src/DerivedData/ModuleCache.noindex -sdk-module-cache-path /src/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /src/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_const_extract_protocols.json -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-generated-files.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-own-target-headers.hmap -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo-eaee17aee96df92022dd96a9efbd9d1c-VFS-iphonesimulator/all-product-headers.yaml -Xcc -iquote -Xcc /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-project-headers.hmap -Xcc -I/src/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources-normal/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources/arm64 -Xcc -I/src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/DerivedSources -emit-objc-header -emit-objc-header-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo-Swift.h -working-directory /src -experimental-emit-module-separately -disable-cmo
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo.debug.dylib normal arm64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -filelist /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.LinkFileList -install_name @rpath/Demo.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo.debug.dylib
+
+ConstructStubExecutorLinkFileList /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-x86_64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    construct-stub-executor-link-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'Demo' from project 'Demo')
+
+CreateUniversalBinary /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo.debug.dylib normal arm64\ x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo.debug.dylib /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo.debug.dylib -output /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo.debug.dylib
+
+ConstructStubExecutorLinkFileList /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-arm64.txt (in target 'Demo' from project 'Demo')
+    cd /src
+    construct-stub-executor-link-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Demo' from project 'Demo')
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo normal x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios17.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-x86_64.txt /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo.debug.dylib -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo
+
+Ld /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo normal arm64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.0-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/src/DerivedData/Build/Products/Debug-iphonesimulator -F/src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -F/src/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @loader_path -Xlinker -rpath -Xlinker /src/DerivedData/Build/Products/Debug-iphonesimulator/PackageFrameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo-ExecutorLinkFileList-normal-arm64.txt /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo.debug.dylib -o /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo
+
+CreateUniversalBinary /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo normal arm64\ x86_64 (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Binary/Demo /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Binary/Demo -output /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo
+
+ExtractAppIntentsMetadata (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Demo --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 17.0 --bundle-identifier com.rajatslakhina.BuildEvidenceDemo --output /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app --target-triple arm64-apple-ios17.0-simulator --target-triple x86_64-apple-ios17.0-simulator --binary-file /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo --dependency-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo_dependency_info.dat --dependency-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo_dependency_info.dat --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftFileList --source-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftFileList --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyMetadataFileList --static-metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyStaticMetadataFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/arm64/Demo.SwiftConstValuesFileList --swift-const-vals-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Objects-normal/x86_64/Demo.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-11 13:40:02.737 appintentsmetadataprocessor[17365:542463] Starting App Intents metadata extraction
+2026-12-11 13:40:02.739 appintentsmetadataprocessor[17365:542463] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+CopySwiftLibs /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Demo.debug.dylib --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Frameworks --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/PlugIns --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/SystemExtensions --scan-folder /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'Demo' from project 'Demo')
+    cd /src
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Info.plist --temp-dir-path /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/ssu --bundle-id com.rajatslakhina.BuildEvidenceDemo --product-path /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app --extracted-metadata-path /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Metadata.appintents --metadata-file-list /src/DerivedData/Build/Intermediates.noindex/Demo.build/Debug-iphonesimulator/Demo.build/Demo.DependencyMetadataFileList --source-file /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app/Info.plist --archive-ssu-assets
+2026-12-11 13:40:02.780 appintentsnltrainingprocessor[17366:542469] Parsing options for appintentsnltrainingprocessor
+2026-12-11 13:40:02.780 appintentsnltrainingprocessor[17366:542469] Starting AppIntents SSU YAML Generation
+2026-12-11 13:40:02.783 appintentsnltrainingprocessor[17366:542469] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-RegisterExecutionPolicyException /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app
+
+Validate /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app (in target 'Demo' from project 'Demo')
+    cd /src
+    builtin-validationUtility /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app (in target 'Demo' from project 'Demo')
+    cd /src
+    /usr/bin/touch -c /src/DerivedData/Build/Products/Debug-iphonesimulator/Demo.app
+
+PruneExplicitPrecompiledModules /src/DerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /src/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /src/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+** BUILD SUCCEEDED **
+

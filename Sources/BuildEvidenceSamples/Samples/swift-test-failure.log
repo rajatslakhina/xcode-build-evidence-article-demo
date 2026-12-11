@@ -1,0 +1,72 @@
+Building for debugging...
+[Planning deferred tasks]
+[27 / 50]
+[30 / 55]
+[40 / 55] Cart
+[45 / 56] CartTests-product
+[53 / 125]
+[56 / 125]
+[64 / 125]
+[67 / 125]
+[72 / 125]
+[75 / 125]
+[77 / 125]
+[80 / 125]
+[84 / 125]
+[87 / 125]
+[89 / 125]
+[90 / 125]
+[99 / 125]
+[101 / 125]
+[102 / 125]
+[104 / 125]
+[106 / 125]
+[109 / 125]
+[110 / 125]
+[114 / 125] CartTests-product
+[119 / 125] CartTests-product
+[121 / 125] CartTests-product
+[124 / 125] CartTests-product
+Build complete! (9.09 secs)
+Test Suite 'All tests' started at 2026-12-11 13:40:15.241.
+Test Suite 'CartTests.xctest' started at 2026-12-11 13:40:15.243.
+Test Suite 'CartXCTests' started at 2026-12-11 13:40:15.243.
+Test Case '-[CartTests.CartXCTests testDiscountTenPercent]' started.
+/src/Tests/CartTests/CartXCTests.swift:5: error: -[CartTests.CartXCTests testDiscountTenPercent] : XCTAssertEqual failed: ("990") is not equal to ("900")
+Test Case '-[CartTests.CartXCTests testDiscountTenPercent]' failed (0.092 seconds).
+Test Case '-[CartTests.CartXCTests testSubtotal]' started.
+Test Case '-[CartTests.CartXCTests testSubtotal]' passed (0.000 seconds).
+Test Suite 'CartXCTests' failed at 2026-12-11 13:40:15.336.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 0.092 (0.093) seconds
+Test Suite 'CartTests.xctest' failed at 2026-12-11 13:40:15.336.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 0.092 (0.093) seconds
+Test Suite 'All tests' failed at 2026-12-11 13:40:15.336.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 0.092 (0.095) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 2403
+􀄵  Target Platform: arm64e-apple-macos14.0
+􀟈  Test emptyCartIsFree() started.
+􀟈  Test discountNeverNegative(pence:) started.
+􀟈  Test discountRoundsDown() started.
+􀟈  Test totalIncludesVAT() started.
+􀟈  Test case passing 1 argument pence → 100 to discountNeverNegative(pence:) started.
+􀟈  Test case passing 1 argument pence → 999 to discountNeverNegative(pence:) started.
+􁁛  Test totalIncludesVAT() passed after 0.001 seconds.
+􁁛  Test emptyCartIsFree() passed after 0.001 seconds.
+􀢄  Test discountRoundsDown() recorded an issue at CartSwiftTests.swift:4:35: Expectation failed: discounted(999, percent: 10) == 900
+􀄵  discounted(999, percent: 10) == 900 → false
+􀄵    discounted(999, percent: 10) → 990
+􀢄  Test discountNeverNegative(pence:) recorded an issue with 1 argument pence → 999 at CartSwiftTests.swift:6:71: Expectation failed: discounted(pence, percent: 10) == pence - pence / 10
+􀄵  discounted(pence, percent: 10) == pence - pence / 10 → false
+􀄵    discounted(pence, percent: 10) → 990
+􀄵    pence - pence / 10 → 900
+􀢄  Test discountNeverNegative(pence:) recorded an issue with 1 argument pence → 100 at CartSwiftTests.swift:6:71: Expectation failed: discounted(pence, percent: 10) == pence - pence / 10
+􀄵  discounted(pence, percent: 10) == pence - pence / 10 → false
+􀄵    discounted(pence, percent: 10) → 99
+􀄵    pence - pence / 10 → 90
+􀢄  Test discountRoundsDown() failed after 0.001 seconds with 1 issue.
+􀢄  Test discountNeverNegative(pence:) with 2 test cases failed after 0.001 seconds with 2 issues.
+􀢄  Test run with 4 tests in 0 suites failed after 0.001 seconds with 3 issues.
+Note: Some test targets reported failures:
+  - CartTests (XCTest)
+  - CartTests (Swift Testing)
